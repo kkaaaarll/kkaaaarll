@@ -4,7 +4,7 @@
 
 <br/><br/>
 
-<img src="https://images.weserv.nl/?url=raw.githubusercontent.com/kkaaaarll/kkaaaarll/main/pfp.png&w=300&h=300&fit=cover&mask=circle&output=png" width="110" />
+<img src="https://images.weserv.nl/?url=cdn.discordapp.com/avatars/944460732320350218/7fe5cdb64aef8f009c271234dae11c39.png&w=300&h=300&fit=cover&mask=circle&output=png" width="110" />
 
 ### hi, i'm karl
 ogfn dev at [shatter](https://shatterfn.com/discord)
